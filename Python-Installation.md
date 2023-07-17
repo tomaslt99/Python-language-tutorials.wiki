@@ -2,7 +2,7 @@ Python language installation - Windows
 
 * [Download Python](https://www.python.org/downloads/)
 * [Download PyCharm](https://www.jetbrains.com/pycharm/download/?section=windows)
-
+-----------------------
 
 Run 1st code
 PyCharm > File > Create New Project > Name “hello_world” & insert code:
@@ -11,7 +11,7 @@ PyCharm > File > Create New Project > Name “hello_world” & insert code:
 print("Hello World")
 ```
 
-> Click "Run ‘main’".
+Click "Run ‘main’".
 
 Output:
 
