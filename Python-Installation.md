@@ -1,7 +1,6 @@
 # Python language installation - Windows
 
 [Download Python](https://www.python.org/downloads/)
-
 [Download PyCharm](https://www.jetbrains.com/pycharm/download/?section=windows)
 
 ### "Code Blocks" installation/setup
