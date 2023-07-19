@@ -78,8 +78,10 @@ Output:
 5
 ```
 
-explanaton:<br>
-# 5 is the absulute value of -5.
+
+<p>
+Explanation:<br>
+# 5 is the absolute value of -5.</p>
 
 ---------------------------
 Pow – function allows passing two pieces of information.
@@ -95,7 +97,7 @@ Output:
 9
 ```
 
-explanaton:<br>
+Explanaton:<br>
 Explanation is like 3^2=9
 
 
